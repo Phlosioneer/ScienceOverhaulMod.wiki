@@ -18,7 +18,7 @@ These methods can be handled by their own singleton class. It's just bookkeeping
 
 These are the methods to determine how much science an experiment is worth.
 
-# CanAfford
+### CanAfford
 
 This can be left as-is.
 
